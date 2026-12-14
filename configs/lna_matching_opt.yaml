@@ -1,0 +1,18 @@
+start_ghz: 5.5
+stop_ghz: 6.1
+points: 61
+topology: pi
+sections: 1
+response: lowpass
+l_range_nh: [0.25, 6.8]
+c_range_pf: [0.2, 4.7]
+q_l: 38
+q_c: 120
+series: E24
+tol_l: 0.05
+tol_c: 0.02
+min_rl_db: 15
+min_gain_db: 11.5
+trials: 1000
+iterations: 14
+seed: 252

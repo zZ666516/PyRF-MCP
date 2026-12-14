@@ -1,0 +1,14 @@
+frequency_ghz: 28
+nx: 16
+ny: 1
+dx_lambda: 0.5
+dy_lambda: 0.5
+scan_deg: 27
+azimuth_deg: 0
+taper: taylor
+sidelobe_db: 32
+phase_bits: 4
+amplitude_rms_db: 0.35
+phase_rms_deg: 3
+trials: 300
+seed: 28

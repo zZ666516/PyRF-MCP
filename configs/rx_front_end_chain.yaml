@@ -1,0 +1,24 @@
+# Antenna gain converts isotropic incident power to available terminal power.
+# Stage powers are input-referred. P1dB denotes input power at compression.
+rx58:
+  frequency_ghz: 5.8
+  antenna_dbi: 6
+  bandwidth_hz: 20000000
+  snr_db: 10
+  stages:
+    - {name: Switch, gain_db: -0.7, nf_db: 0.7, iip3_dbm: 55, ip1db_dbm: 32}
+    - {name: LNA, gain_db: 18, nf_db: 1.1, iip3_dbm: 5, ip1db_dbm: -6}
+    - {name: BPF, gain_db: -1.8, nf_db: 1.8, iip3_dbm: 60, ip1db_dbm: 37}
+    - {name: Mixer, gain_db: -6, nf_db: 7, iip3_dbm: 18, ip1db_dbm: 7}
+    - {name: IFA, gain_db: 24, nf_db: 3, iip3_dbm: 9, ip1db_dbm: -3}
+rx28:
+  frequency_ghz: 28
+  antenna_dbi: 10
+  bandwidth_hz: 400000000
+  snr_db: 12
+  stages:
+    - {name: Switch, gain_db: -1.5, nf_db: 1.5, iip3_dbm: 43, ip1db_dbm: 26}
+    - {name: LNA, gain_db: 22, nf_db: 2.6, iip3_dbm: -1, ip1db_dbm: -12}
+    - {name: BPF, gain_db: -2.4, nf_db: 2.4, iip3_dbm: 50, ip1db_dbm: 30}
+    - {name: Mixer, gain_db: -8, nf_db: 9.5, iip3_dbm: 13, ip1db_dbm: 2}
+    - {name: IFA, gain_db: 26, nf_db: 4, iip3_dbm: 7, ip1db_dbm: -4}

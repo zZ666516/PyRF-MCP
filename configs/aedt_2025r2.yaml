@@ -1,0 +1,7 @@
+version: "2025.2"
+non_graphical: true
+start_ghz: 5.5
+stop_ghz: 6.1
+points: 61
+max_complex_error: 0.001
+timeout_s: 480

@@ -1,0 +1,26 @@
+{
+  "cursor": {
+    "mcpServers": {
+      "pyrf": {
+        "command": "pyrf-mcp",
+        "args": [
+          "serve"
+        ]
+      }
+    }
+  },
+  "claude_desktop": {
+    "mcpServers": {
+      "pyrf": {
+        "command": "pyrf-mcp",
+        "args": [
+          "serve"
+        ]
+      }
+    }
+  },
+  "codex": {
+    "cli": "codex mcp add pyrf -- pyrf-mcp serve",
+    "config_toml": "[mcp_servers.pyrf]\ncommand = \"pyrf-mcp\"\nargs = [\"serve\"]\ntool_timeout_sec = 600"
+  }
+}

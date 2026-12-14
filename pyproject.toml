@@ -1,0 +1,44 @@
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[project]
+name = "pyrf-mcp"
+version = "0.2.0"
+description = "RF design tools for MCP, with optional AEDT Circuit cross-validation"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = [
+  "numpy>=1.24", "scipy>=1.10", "scikit-learn>=1.3",
+  "matplotlib>=3.7", "pydantic>=2.7,<3", "PyYAML>=6", "mcp>=1.15,<2"
+]
+
+[project.optional-dependencies]
+aedt = ["pyaedt>=1.0,<2"]
+vna = ["pyvisa>=1.13"]
+test = ["pytest>=8", "jsonschema>=4.20", "ruff>=0.11"]
+
+[project.scripts]
+pyrf-mcp = "pyrf_mcp.cli:main"
+
+[tool.hatch.build]
+exclude = ["/data/commercial", "/runs"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/pyrf_mcp"]
+
+[tool.hatch.build.targets.wheel.force-include]
+"data/sample_lna_gaas.s2p" = "pyrf_mcp/data/sample_lna_gaas.s2p"
+"configs" = "pyrf_mcp/configs"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I", "B"]

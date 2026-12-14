@@ -1,0 +1,32 @@
+{
+  "parts": [
+    {
+      "kind": "C",
+      "placement": "shunt",
+      "value": 6.8e-13,
+      "q": 120.0
+    },
+    {
+      "kind": "L",
+      "placement": "series",
+      "value": 1.3e-09,
+      "q": 38.0
+    },
+    {
+      "kind": "C",
+      "placement": "shunt",
+      "value": 2e-13,
+      "q": 120.0
+    }
+  ],
+  "ref_hz": 5800000000.0,
+  "spec": {
+    "start_ghz": 5.5,
+    "stop_ghz": 6.1,
+    "points": 61,
+    "version": "2025.2",
+    "non_graphical": true,
+    "max_complex_error": 0.001,
+    "timeout_s": 480
+  }
+}

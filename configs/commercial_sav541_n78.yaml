@@ -1,0 +1,22 @@
+# SAV-541+, VDS 3 V / ID 60 mA. The input ladder drives a 50-ohm terminated DUT.
+start_ghz: 3.3
+stop_ghz: 3.8
+points: 101
+topology: pi
+sections: 1
+response: lowpass
+series: E24
+l_range_nh: [0.25, 6.8]
+c_range_pf: [0.2, 4.7]
+q_l: 38
+q_c: 120
+# Fixed E24 gate damping included in the load during ladder optimization.
+series_r_ohm: 1.2
+tol_r: 0.01
+tol_l: 0.05
+tol_c: 0.02
+min_rl_db: 15
+min_gain_db: 14
+trials: 1000
+iterations: 24
+seed: 252
